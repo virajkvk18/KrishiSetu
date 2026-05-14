@@ -30,6 +30,17 @@
 [![Razorpay](https://img.shields.io/badge/Razorpay-02042B?style=flat-square&logo=razorpay&logoColor=3395FF)](https://razorpay.com)
 [![Google Maps](https://img.shields.io/badge/Google_Maps-4285F4?style=flat-square&logo=googlemaps&logoColor=white)](https://developers.google.com/maps)
 
+<br />
+
+### 🚧 Live Prototype (Work in Progress)
+
+> ⚠️ **This is an early-stage UI prototype — not the full working product.**
+> Core flows and screens are live for demonstration. Backend integration, payments, and real-time features are actively being built.
+
+**👉 [View Live Prototype → krishi-setu-six.vercel.app](https://krishi-setu-six.vercel.app/)**
+
+*I'm actively working on building out the complete platform. Stay tuned for updates!*
+
 </div>
 
 ---
@@ -136,7 +147,9 @@ Mobile App   MongoDB     Razorpay    AI Engine    GPS Track    Firebase
 ✅  DONE      User Surveys Conducted (500+ responses)
 ✅  DONE      UI/UX Prototype Designed (Figma)
 ✅  DONE      Backend Architecture Ready
-🔄  ACTIVE    MVP Development
+✅  DONE      Frontend Prototype Live → krishi-setu-six.vercel.app
+🔄  ACTIVE    MVP Development (Backend + API Integration)
+🔄  ACTIVE    Payment Gateway & Real-time Features
 📅  PLANNED   Local Pilot Testing — Q3 2026
 🚀  FUTURE    Nationwide Launch — Q1 2027
 ```
@@ -189,7 +202,9 @@ cp .env.example .env
 npm run dev
 ```
 
-> **Quick preview:** Open `krishisetu.html` directly in any browser for the full interactive prototype — no install required.
+> **Quick preview:** Visit **[krishi-setu-six.vercel.app](https://krishi-setu-six.vercel.app/)** to explore the live UI prototype directly in your browser — no install required.
+>
+> ⚠️ Note: This prototype demonstrates the UI/UX flow only. Full backend functionality is currently under active development.
 
 ---
 
